@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Game - Premium Snake Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <div class="game-container">
+        <header>
+            <h1>SNACK<span>GAME</span></h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">SCORE</span>
+                    <span id="score" class="value">000</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">HIGH SCORE</span>
+                    <span id="high-score" class="value">000</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            
+            <div id="game-over" class="overlay hidden">
+                <div class="overlay-content">
+                    <h2>GAME OVER</h2>
+                    <p>Your score: <span id="final-score">0</span></p>
+                    <button id="restart-btn">PLAY AGAIN</button>
+                </div>
+            </div>
+
+            <div id="start-screen" class="overlay">
+                <div class="overlay-content">
+                    <h2>READY?</h2>
+                    <p>Use Arrow Keys to Move</p>
+                    <button id="start-btn">START GAME</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-hint">
+            <span>↑</span>
+            <div class="middle-row">
+                <span>←</span>
+                <span>↓</span>
+                <span>→</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
