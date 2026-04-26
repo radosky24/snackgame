@@ -192,3 +192,17 @@ button:active {
     border-radius: 6px;
     font-size: 0.8rem;
 }
+
+footer {
+    margin-top: auto;
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+footer p {
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    letter-spacing: 0.5px;
+    opacity: 0.8;
+}
